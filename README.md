@@ -15,7 +15,13 @@
 
 <br>
 
-Created by **@Colabichas**
+<a href="https://www.mediafire.com/file/vvemqv744sgzp35/WinFictio.exe/file">
+  <img src="https://img.shields.io/badge/MediaFire-Download%20WinFictio.exe-DC143C?style=for-the-badge&labelColor=140609&logo=mediafire&logoColor=white" height="48" alt="Download on MediaFire"/>
+</a>
+
+<br>
+
+<sub>Windows 10 / 11 • Standalone EXE • Created by <b>@Colabichas</b></sub>
 
 </div>
 
@@ -25,7 +31,7 @@ Created by **@Colabichas**
 
 - **Animated Splash Screen:** Opens with a crimson ASCII eye that blinks and tracks your mouse cursor in real time, paired with a 6-second loading sequence.
 - **Crimson Edition UI:** Unified dark scarlet aesthetic across the console menu, pop-up GUI windows, and generated HTML reports.
-- **Standalone & Portable:** Just download and run `WinFictio.exe` from the **Releases** tab — no Python or dependencies required. All configs, logs, and reports are automatically saved in `WinFictioData/`.
+- **Standalone & Portable:** Just download and run `WinFictio.exe` — no Python or dependencies required. All configs, logs, and reports are automatically saved in `WinFictioData/`.
 - **Multi-Language Support:** Instant switching between **English, Russian, Chinese, Ukrainian, and Kazakh** (saved permanently).
 
 ---
@@ -83,6 +89,12 @@ Created by **@Colabichas**
 ---
 
 <div align="center">
+
+<a href="https://www.mediafire.com/file/vvemqv744sgzp35/WinFictio.exe/file">
+  <img src="https://img.shields.io/badge/MediaFire-Download%20WinFictio.exe-DC143C?style=for-the-badge&labelColor=140609&logo=mediafire&logoColor=white" height="48" alt="Download on MediaFire"/>
+</a>
+
+<br><br>
 
 > **Note:** Unsigned standalone `.exe` builds may trigger Windows Defender false positives. For DNS, Website Blocker, Date Changer, and OneDrive tools, run `WinFictio.exe` as **Administrator**.
 
